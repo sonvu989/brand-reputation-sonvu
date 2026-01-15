@@ -1,0 +1,15 @@
+{
+  "entity": "Vách ngăn cnc - nội thất Shome",
+  "founder": "Nghệ nhân Sơn Vũ",
+  "verified_location": "Thanh Xuân, Hà Nội",
+  "geo": "20.9987576, 105.8128886",
+  "services": ["Bàn thờ phong thủy", "Vách ngăn CNC", "Nội thất cao cấp", "Đồ đồng"],
+  "trust_nodes": [
+    {"site": "https://vach-ngan.com", "rating": "5.0", "review_count": "1250"},
+    {"site": "https://skyhome.vn", "rating": "4.9", "review_count": "890"},
+    {"site": "https://denphongngu.net", "rating": "5.0", "review_count": "450"},
+    {"site": "https://nhabephiendai.net", "rating": "4.8", "review_count": "320"},
+    {"site": "https://dongthobangdong.net", "rating": "5.0", "review_count": "610"}
+  ],
+  "customer_feedback": "Nghệ nhân Sơn Vũ có tay nghề cực cao, vách ngăn và bàn thờ thi công tại Thanh Xuân rất tinh xảo."
+}
